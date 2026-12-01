@@ -1,0 +1,26 @@
+{
+  "name": "pearl-short",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tsc": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.3.0",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "^4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "^4.0.548",
+    "@remotion/three": "4.0.548",
+    "postprocessing": "6.37.6",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548",
+    "three": "0.178.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/three": "0.178.1",
+    "typescript": "5.8.3"
+  }
+}
