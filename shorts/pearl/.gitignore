@@ -4,3 +4,4 @@ audio/out/voice48.wav
 audio/out/stem_*.wav
 voice/v16.wav
 qa/
+__pycache__/
